@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yushi Wei",
+    "section": "",
+    "text": "Data Wrangling: Experience with R and Tidyverse.\nVisualization: Proficient in ggplot2 for data storytelling.\nQuarto: Building professional websites and documents."
+  },
+  {
+    "objectID": "index.html#skills",
+    "href": "index.html#skills",
+    "title": "Yushi Wei",
+    "section": "",
+    "text": "Data Wrangling: Experience with R and Tidyverse.\nVisualization: Proficient in ggplot2 for data storytelling.\nQuarto: Building professional websites and documents."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Yushi Wei",
+    "section": "Education",
+    "text": "Education\n\nUniversity of Colorado, Bachelor of Science.\nGPA: 3.7/4.0.\nCourses: Data Wrangling & Visualization, Linear Algebra, Calculus."
+  },
+  {
+    "objectID": "index.html#skills-1",
+    "href": "index.html#skills-1",
+    "title": "Yushi Wei",
+    "section": "Skills",
+    "text": "Skills\n\n[cite_start]Data Wrangling: Experience with R and Tidyverse. [cite: 56]\n[cite_start]Visualization: Proficient in ggplot2 for data storytelling. [cite: 56]\n[cite_start]Quarto: Building professional websites and documents. [cite: 56]"
+  },
+  {
+    "objectID": "index.html#education-1",
+    "href": "index.html#education-1",
+    "title": "Yushi Wei",
+    "section": "Education",
+    "text": "Education\n\n[cite_start]University of Colorado [cite: 57, 58]\n[cite_start]GPA: 3.7/4.0. [cite: 57, 58]\n[cite_start]Courses: Data Wrangling & Visualization, Linear Algebra, Calculus. [cite: 57, 58]\n\nThis is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "hobbies.html",
+    "href": "hobbies.html",
+    "title": "hobbies",
+    "section": "",
+    "text": "[cite_start]I have a wide range of hobbies that I enjoy in my free time: [cite: 62]"
+  },
+  {
+    "objectID": "hobbies.html#photography",
+    "href": "hobbies.html#photography",
+    "title": "hobbies",
+    "section": "1. Photography",
+    "text": "1. Photography\nI enjoy capturing moments in life. [cite_start]Photography has taught me to view the world from different perspectives. [cite: 62]\n [cite_start]A sample of my photography work. [cite: 63]"
+  },
+  {
+    "objectID": "hobbies.html#programming",
+    "href": "hobbies.html#programming",
+    "title": "hobbies",
+    "section": "2. Programming",
+    "text": "2. Programming\n[cite_start]Solving real-world problems through code is very rewarding, which is why I chose this course. [cite: 62]"
+  },
+  {
+    "objectID": "hobbies.html#travel",
+    "href": "hobbies.html#travel",
+    "title": "hobbies",
+    "section": "3. Travel",
+    "text": "3. Travel"
+  },
+  {
+    "objectID": "hobbies.html#cite_starttraveling-allows-me-to-experience-different-cultures-and-cuisines-broadening-my-horizons.-cite-62",
+    "href": "hobbies.html#cite_starttraveling-allows-me-to-experience-different-cultures-and-cuisines-broadening-my-horizons.-cite-62",
+    "title": "hobbies",
+    "section": "[cite_start]Traveling allows me to experience different cultures and cuisines, broadening my horizons. [cite: 62]",
+    "text": "[cite_start]Traveling allows me to experience different cultures and cuisines, broadening my horizons. [cite: 62]"
+  }
+]

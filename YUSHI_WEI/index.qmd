@@ -1,0 +1,48 @@
+---
+title: "Yushi Wei"
+about:
+  template: jolla
+  image: profile.jpg
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:yushi@example.com
+    - icon: github
+      text: Github
+      href: https://github.com/YushiCR7
+---
+
+## Skills
+* **Data Wrangling**: Experience with R and Tidyverse.
+* **Visualization**: Proficient in ggplot2 for data storytelling.
+* **Quarto**: Building professional websites and documents.
+
+## Education
+* **University of Colorado**, Bachelor of Science.
+* **GPA**: 3.7/4.0.
+* **Courses**: Data Wrangling & Visualization, Linear Algebra, Calculus.
+---
+
+## Skills
+
+-   \[cite_start\]**Data Wrangling**: Experience with R and Tidyverse. \[cite: 56\]
+-   \[cite_start\]**Visualization**: Proficient in ggplot2 for data storytelling. \[cite: 56\]
+-   \[cite_start\]**Quarto**: Building professional websites and documents. \[cite: 56\]
+
+## Education
+
+-   \[cite_start\]**University of Colorado** \[cite: 57, 58\]
+
+-   \[cite_start\]**GPA**: 3.7/4.0. \[cite: 57, 58\]
+
+-   
+
+    ## \[cite_start\]**Courses**: Data Wrangling & Visualization, Linear Algebra, Calculus. \[cite: 57, 58\]
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+```{r}
+1 + 1
+```

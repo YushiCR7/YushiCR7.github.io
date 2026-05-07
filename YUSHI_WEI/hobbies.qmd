@@ -1,0 +1,19 @@
+---
+title: "hobbies"
+---
+
+\[cite_start\]I have a wide range of hobbies that I enjoy in my free time: \[cite: 62\]
+
+## 1. Photography
+
+I enjoy capturing moments in life. \[cite_start\]Photography has taught me to view the world from different perspectives. \[cite: 62\]
+
+![My Photography](bcb0fed2a9ac488f9cb1614ce5cca9f2.jpg) \[cite_start\]*A sample of my photography work.* \[cite: 63\]
+
+## 2. Programming
+
+\[cite_start\]Solving real-world problems through code is very rewarding, which is why I chose this course. \[cite: 62\]
+
+## 3. Travel
+
+## \[cite_start\]Traveling allows me to experience different cultures and cuisines, broadening my horizons. \[cite: 62\]
